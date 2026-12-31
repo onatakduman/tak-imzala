@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Mac’te e-imza: sürücü kurmadan PDF imzala | Tak İmzala</title>
+  <meta name="description" content="USB e-imzanı Mac’ine tak, PDF’ini imzala. Kart sürücüsü ve Java gerekmez. Tak İmzala internete bağlanmaz, PIN’ini saklamaz.">
+  <link rel="canonical" href="https://onatakduman.github.io/tak-imzala/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://onatakduman.github.io/tak-imzala/">
+  <meta property="og:image" content="https://onatakduman.github.io/tak-imzala/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Tak İmzala">
+  <meta property="og:title" content="Mac’te e-imza: tak, PDF’ini imzala">
+  <meta property="og:description" content="Kart sürücüsü ve Java gerekmez. İnternete bağlanmaz, PIN’ini saklamaz.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="page top">
+      <p class="brand"><img src="img/icon-96.webp" alt="" width="48" height="48">Tak İmzala</p>
+      <nav aria-label="Sayfadaki bölümler">
+        <ul>
+          <li><a href="#nasil">Nasıl imzalanır</a></li>
+          <li><a href="#guvenlik">Güvenlik</a></li>
+          <li><a href="#kartlar">Kartlar</a></li>
+          <li><a href="#sorular">Sorular</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="page intro">
+      <div>
+        <h1>Mac’te e-imza: <span>tak, PDF’ini imzala</span></h1>
+        <p class="lead">Kart sürücüsü ya da Java kurmazsın. Tak İmzala, USB e-imzanla doğrudan konuşur.</p>
+        <a class="button" href="https://apps.apple.com/tr/app/id6854477463">Mac App Store’dan indir</a>
+        <p class="needs">İlk 5 imza ücretsiz. Apple çipli Mac’ler için, macOS 15 ve sonrası</p>
+      </div>
+      <picture>
+        <source type="image/avif" srcset="img/stick-720.avif 720w, img/stick-1440.avif 1440w" sizes="(min-width: 60rem) 35rem, 92vw">
+        <img src="img/stick-1440.webp" srcset="img/stick-720.webp 720w, img/stick-1440.webp 1440w" sizes="(min-width: 60rem) 35rem, 92vw" width="1440" height="716" alt="USB-C uçlu, beyaz bir e-imza.">
+      </picture>
+    </div>
+  </header>
+
+  <main>
+    <figure class="page shot">
+      <picture>
+        <source type="image/avif" srcset="img/window-1060.avif 1060w, img/window-2120.avif 2120w" sizes="(max-width: 1144px) 92vw, 1056px">
+        <img src="img/window-2120.webp" srcset="img/window-1060.webp 1060w, img/window-2120.webp 2120w" sizes="(max-width: 1144px) 92vw, 1056px" width="2120" height="1560" fetchpriority="high" alt="Tak İmzala penceresi: solda sözleşme ve üzerindeki imza kutusu, sağda karttaki ad, PIN alanı ve İmzala düğmesi.">
+      </picture>
+      <figcaption>Ekranlar gerçek uygulamadan. Kişiler ve sözleşme örnektir.</figcaption>
+    </figure>
+
+    <section class="page part">
+      <h2>E-imza Mac’te çalışır mı?</h2>
+      <div class="text">
+        <p>Evet. USB e-imza aslında küçük bir kart okuyucudur, içinde SIM kart boyunda çipli bir kart durur. macOS bu okuyucuların çoğunu kendiliğinden tanır. İmza atmak için ise genelde önce kartın sürücüsü, bazen bir de Java kurulur.</p>
+        <p>Tak İmzala’da bunlara gerek yok, çünkü uygulama kartın dilini kendisi bilir. E-imzanı MacBook’una ya da masaüstü Mac’ine takarsın, adın ekranda görünür. Bunun için PIN bile gerekmez.</p>
+      </div>
+    </section>
+
+    <section class="page part" id="nasil">
+      <h2>PDF e-imza ile nasıl imzalanır?</h2>
+      <ol class="text steps">
+        <li>
+          <div>
+            <h3>PDF’ini aç, e-imzanı tak</h3>
+            <p>Kart kendiliğinden okunur.</p>
+          </div>
+          <img src="img/step-card.webp" width="540" height="328" loading="lazy" alt="Kart bilgisi: ad, sertifikayı veren ve geçerlilik tarihi.">
+        </li>
+        <li>
+          <div>
+            <h3>İmzanın yerini seç</h3>
+            <p>Sürükle, köşesinden büyüt. İstersen sayfada hiç görünmesin.</p>
+          </div>
+          <img src="img/step-place.webp" width="590" height="304" loading="lazy" alt="Sözleşmenin altında, taşınabilen imza kutusu.">
+        </li>
+        <li>
+          <div>
+            <h3>PIN’ini yaz, İmzala’ya bas</h3>
+            <p>Her belge için PIN yeniden sorulur.</p>
+          </div>
+          <img src="img/step-pin.webp" width="540" height="280" loading="lazy" alt="PIN alanı ve İmzala düğmesi.">
+        </li>
+        <li>
+          <div>
+            <h3>İmzalı kopyayı kaydet</h3>
+            <p>Açtığın dosya olduğu gibi kalır.</p>
+          </div>
+          <img src="img/step-saved.webp" width="540" height="236" loading="lazy" alt="İmzalandı yazısı, Finder’da göster ve Paylaş düğmeleri.">
+        </li>
+      </ol>
+    </section>
+
+    <section class="band" id="guvenlik">
+      <div class="page">
+        <h2>Belgen de PIN’in de sende kalır</h2>
+        <div class="facts">
+          <div>
+            <h3>İnternete bağlanmaz</h3>
+            <p>Uygulamanın ağ izni yok, bağlanmak istese macOS engeller. Belgen hiçbir yere yüklenmez.</p>
+          </div>
+          <div>
+            <h3>PIN’ini saklamaz</h3>
+            <p>PIN yalnızca karta gider. Sen yazarken öteki programlar tuşlarını göremez.</p>
+          </div>
+          <div>
+            <h3>İki yanlış PIN’den sonra durur</h3>
+            <p>Üst üste girilen yanlış PIN kartı kilitler. Uygulama ikinci yanlışta durur ve kapatıp açsan da bunu unutmaz. Başka programlarda girdiğin yanlışları ise her kartta göremez.</p>
+          </div>
+          <div>
+            <h3>Karşı tarafın imzasını bozmaz</h3>
+            <p>Yeni imza dosyanın sonuna eklenir. Aynı sözleşmeyi birkaç kişi sırayla imzalayabilir.</p>
+          </div>
+        </div>
+        <img src="img/two-signatures.webp" width="1390" height="290" loading="lazy" alt="Aynı sözleşmenin altında yan yana iki imza.">
+      </div>
+    </section>
+
+    <section class="page part" id="kartlar">
+      <div class="side">
+        <h2>Hangi <span class="whole">e-imzalarla</span> çalışır?</h2>
+        <picture>
+          <source type="image/avif" srcset="img/stick-inside-1000.avif">
+          <img src="img/stick-inside-1000.webp" width="1000" height="1085" loading="lazy" alt="Beyaz USB e-imza ve yanında, içinden çıkan SIM kart boyundaki çipli kart.">
+        </picture>
+      </div>
+      <div class="text">
+        <p>Belirleyici olan USB çubuğun markası değil, içindeki kartın türü.</p>
+        <table>
+          <thead>
+            <tr><th scope="col">İçindeki kart</th><th scope="col">Durum</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">AKİS, RSA anahtarlı</th><td>Gerçek kartla denendi, çalışıyor</td></tr>
+            <tr><th scope="row">AKİS, EC-384 anahtarlı (yeni kartlar)</th><td>Destekleniyor, gerçek kartla henüz denenmedi</td></tr>
+            <tr><th scope="row">SafeNet eToken 5110 CC, IDPrime</th><td>Destekleniyor, gerçek kartla henüz denenmedi</td></tr>
+            <tr><th scope="row">Öteki kartlar</th><td>Tanınmaz, PIN de sorulmaz</td></tr>
+          </tbody>
+        </table>
+        <p>Türünü bilmen gerekmez. Taktığında denenmemiş bir kartsa uygulama bunu söyler.</p>
+        <h3>Ne gerekir?</h3>
+        <ul>
+          <li>Apple çipli bir Mac: M1 ve sonrası. Intel Mac’lerde çalışmaz.</li>
+          <li>macOS 15 ya da sonrası</li>
+          <li>USB e-imza ya da USB kart okuyucuda bir e-imza kartı</li>
+          <li>Kartta süresi dolmamış bir sertifika</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page part">
+      <h2>Neyi yapmaz?</h2>
+      <ul class="text">
+        <li>Zaman damgası eklemez. İmzadaki saat Mac’inin saatidir. Zaman damgası isteyen kurumlar için yetmez.</li>
+        <li>Sertifikanın iptal edilip edilmediğine bakmaz, çünkü bunun için internet gerekir.</li>
+        <li>UYAP’a ya da e-Devlet’e giriş yapmaz, UDF dosyası açmaz. Yalnızca PDF imzalar.</li>
+        <li>Parolayla korunan PDF’leri imzalamaz.</li>
+        <li>Belgeleri toplu imzalamaz, her seferinde birini imzalar.</li>
+      </ul>
+    </section>
+
+    <section class="page part" id="sorular">
+      <h2>Sık sorulanlar</h2>
+      <div class="text">
+        <h3>Tak İmzala ücretli mi?</h3>
+        <p>İlk 5 imza ücretsiz, kartını ve belgelerini bunlarla denersin. Sonrası için Tak İmzala Pro’yu 499,99 TL’ye bir kez alırsın, abonelik yok. Ödemeyi App Store alır, satın aldığın Pro aynı Apple hesabını kullandığın öteki Mac’lerde de açılır.</p>
+        <h3>E-imzam olmadan deneyebilir miyim?</h3>
+        <p>Evet. Açılış ekranında “Kartsız dene”ye bas; örnek bir belge ve deneme kartı açılır. Bu kartla atılan imza geçerli değildir ve ücretsiz imzalarından düşmez.</p>
+        <h3>E-imza ıslak imza yerine geçer mi?</h3>
+        <p><a href="https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5070.pdf">5070 sayılı Kanun’a</a> göre güvenli elektronik imza, elle atılan imzayla aynı hukuki sonucu doğurur. Bunun için kartındaki sertifika nitelikli olmalı. Kanunların resmî şekil ya da özel merasim aradığı işlemler ve teminat sözleşmelerinin çoğu bunun dışındadır.</p>
+        <h3>Önizleme’de attığım imza e-imza mı?</h3>
+        <p>Hayır. Önizleme sayfaya imzanın resmini koyar. E-imza dosyanın içine yazılır; kimin imzaladığını ve belgenin sonradan değişip değişmediğini gösterir.</p>
+        <h3>Karşı taraf imzalı PDF’i açabilir mi?</h3>
+        <p>Evet, her PDF gibi açılır. İmza, PDF imzalarının Avrupa standardı olan PAdES biçimindedir (PAdES-B-B). İmzalı bir dosyayı OpenSSL, Poppler, pyHanko ve Avrupa Komisyonu’nun DSS kitaplığıyla denetledik, hepsi imzayı doğru buldu. Adobe Acrobat ve İmzager ile henüz denemedik. Belgeyi bir kuruma vereceksen hangi imzayı kabul ettiğini önceden sor.</p>
+        <h3>Yazdırınca imza geçerli kalır mı?</h3>
+        <p>Hayır. Sayfadaki kutu yalnızca görüntüdür, imza dosyanın içindedir. Belgeyi kâğıt olarak değil, dosya olarak gönder.</p>
+        <h3>E-imzamın ucu USB-A, Mac’ime nasıl takarım?</h3>
+        <p>Yeni MacBook’ların USB girişleri USB-C’dir. USB-C uçlu e-imza doğrudan takılır, USB-A uçlu olan için USB-C çevirici ya da çoklayıcı gerekir.</p>
+        <h3>Mac’im e-imzamı görmüyor, ne yapayım?</h3>
+        <p>Çıkarıp yeniden tak. Çevirici kullanıyorsan başka bir girişte ya da başka bir çeviriciyle dene. İçindeki kartın yerine tam oturduğuna bak. Başka bir imza programı açıksa kapat, kartı o kullanıyor olabilir.</p>
+        <h3>PIN’im kilitlendi, buradan açılır mı?</h3>
+        <p>Hayır. Kilit, kartını veren kurumun programında PUK koduyla açılır.</p>
+      </div>
+    </section>
+
+    <section class="page part" id="gizlilik">
+      <h2>Gizlilik</h2>
+      <div class="text">
+        <p>Tak İmzala bilgi toplamaz, hesap açtırmaz, internete bağlanmaz. Pro’yu alırsan satın almayı App Store yapar.</p>
+        <p>Mac’inde ne saklandığı ve satış kaydının nereye gittiği <a href="gizlilik.html">gizlilik sayfasında</a> yazıyor.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page">
+      <div class="get">
+        <p class="brand"><img src="img/icon-96.webp" alt="" width="48" height="48" loading="lazy">Tak İmzala</p>
+        <a class="button" href="https://apps.apple.com/tr/app/id6854477463">Mac App Store’dan indir</a>
+      </div>
+      <p>Tak İmzala bağımsız bir uygulamadır. Hiçbir kamu kurumuyla ya da sertifika sağlayıcıyla bağı yoktur. Okuyucu, kart ve sertifika ayrıca alınır.</p>
+      <p><a href="destek.html">Destek</a>, <a href="gizlilik.html">Gizlilik</a></p>
+      <p>Mac, macOS, MacBook ve Mac App Store, Apple Inc.’in markalarıdır. Öteki adlar kendi sahiplerinindir. Resimdeki e-imza temsilidir.</p>
+    </div>
+  </footer>
+</body>
+</html>
